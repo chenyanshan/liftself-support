@@ -10,18 +10,19 @@ This is the publisher-maintained documentation and feedback repository for the L
 
 ## Availability
 
-LiftSelf for Android is available from the [official download page](https://hihihiai.com/liftself#download) as a signed ARM64 APK: version 1.0.0 (20), Android 7.0 or later. This direct download does not offer Pro purchases and is not a Google Play release.
+LiftSelf for Android is available from the [official download page](https://hihihiai.com/liftself#download) as a signed ARM64 APK: version 1.0.2 (22), Android 7.0 or later. This direct download does not offer Pro purchases and is not a Google Play release.
 
-The iOS App Store release and Apple Watch / Wear OS companions remain in preparation. Check the official download page for the current version and platform status.
+LiftSelf is available on the App Store, with its Apple Watch companion. Wear OS is not publicly available yet. Check the official download page for the current version and platform status.
 
 ## Product facts
 
 | Question | Answer |
 | --- | --- |
-| Platforms | Android ARM64 APK available; iOS App Store release and Apple Watch / Wear OS companions in preparation |
+| Platforms | iOS on the App Store with Apple Watch; Android ARM64 APK available; Wear OS not publicly available |
 | Offline | Core workout recording and history work offline; store and iCloud operations require their services |
 | Account | No LiftSelf account or registration |
-| Data | Stored on your device; optional private iCloud sync in supported Apple builds |
+| Data | Stored locally; private iCloud sync on iPhone includes saved routines and completed workout history |
+| New iPhone | With the same Apple Account and sync enabled, records already uploaded to iCloud restore automatically; no manual export is required for those synced records |
 | Android cloud | No iCloud or Google Drive sync; use file export/import |
 | Import | Supported Strong / Hevy workout-history CSVs; review dates, units and exercise types before saving |
 | Free | Unlimited workouts, history and templates; 7 custom exercises; 30-day charts; import/export and backups |
@@ -37,6 +38,12 @@ The launch period starts with public App Store availability, not each person’s
 Keep your original export and existing app until you have checked the result. Importing CSV transfers supported completed workout records, not the original account, saved routine library or every attachment. After importing, you can choose a workout from that file, edit it and save it as a LiftSelf template. Follow the [step-by-step migration guide](guides/strong-hevy-import.md).
 
 LiftSelf focuses on private offline logging. This does not mean Strong or Hevy lacks offline support or lifetime offers: check each product’s current official information. There is no claim of complete feature parity.
+
+## Moving to a new iPhone
+
+Let the old iPhone finish syncing online. On the new iPhone, use the same Apple Account, allow iCloud for LiftSelf and open an up-to-date version of the app with sync enabled. Wait for your saved routines and completed workout history to appear, including workout names, dates, sets, weights and reps. Check the records before erasing the old phone.
+
+Manual export is not required for records already synced to iCloud. JSON provides an extra recovery copy and transfers local-only journal content such as photos and workout notes. Android, cross-platform moves and devices without working iCloud sync use file export/import. See [sync scope and transfer steps](guides/data-and-backups.md#moving-to-a-new-iphone).
 
 ## Feedback
 

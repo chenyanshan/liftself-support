@@ -4,19 +4,32 @@ LiftSelf stores its journal on the device and does not require a LiftSelf accoun
 
 ## Apple devices
 
-Supported Apple builds can synchronize selected records through your private iCloud storage. Sync is on by default and can be turned off in **Settings → Your data → Backup & restore**. An exchange already in progress completes before new sync operations stop. Turning it off does not remove existing local or cloud copies.
+On iPhone, LiftSelf automatically synchronizes saved routines and completed workout history through your private iCloud storage. Sync is on by default and can be turned off in **Settings → Your data → Backup & restore**. An exchange already in progress completes before new sync operations stop. Turning it off does not remove existing local or cloud copies.
 
-The synchronized scope includes saved routines, their names and notes, exercise/set plans, folders/order, and completed workout names, dates and set records. Workout notes, photos, body measurements, health/energy data, unfinished workouts and purchase entitlements are excluded. Sync is not a complete backup, and deletions of synchronized records can propagate when sync is enabled.
+In the public iOS 1.0.0 release, the synchronized scope includes saved routines, their names and notes, exercise/set plans, folders/order, and completed workout names, dates, sets, weights, reps, durations and distances. Workout notes, photos, body measurements, health/energy data, unfinished workouts and purchase entitlements are excluded. Sync is not a complete backup, and deletions of synchronized records can propagate when sync is enabled.
+
+## Moving to a new iPhone
+
+**You do not need to manually export records that have already synced to iCloud.** This also applies when reinstalling LiftSelf with the same Apple Account, as long as the records remain in iCloud.
+
+1. On the old iPhone, keep LiftSelf iCloud sync enabled and connect to the internet. Let the latest changes finish syncing; resolve any sync error shown in the app before relying on the cloud copy.
+2. On the new iPhone, sign in to the **same Apple Account**, allow LiftSelf to use iCloud, and install an up-to-date version of LiftSelf.
+3. Open LiftSelf with sync enabled and wait for the uploaded routines and completed workout history to appear. Sync requires internet and available iCloud storage; it is not an instant restore promise.
+4. Check your history and templates on the new iPhone before erasing or removing the old installation.
+
+The restored history includes workout names, dates, set records, weights and reps. A new installation fetches and merges cloud records; an empty local history is not a request to delete the cloud history. Deliberately deleting a synced record while sync is enabled is different: that deletion can propagate.
+
+Use JSON for an additional recovery copy and for local-only journal content such as photos and workout notes. Changes that never uploaded are not recoverable from iCloud. If you use a different Apple Account, turn sync off, or cannot finish syncing, transfer your supported journal data with file export/import instead. Restore Pro separately using the store account that purchased it.
 
 ## Android
 
-Use deliberate file export and import. Android has no iCloud or Google Drive sync. The QR scanner uses Google ML Kit; its SDK can send performance/usage information to Google. “Local-first” does not mean that every optional platform service performs no networking. See the [platform-specific privacy policy](https://hihihiai.com/liftself/privacy).
+Android and cross-platform moves use file export and import. Android has no iCloud or Google Drive sync. Export a LiftSelf JSON file outside the old app, then preview and restore it on the new device. The QR scanner uses Google ML Kit; its SDK can send performance/usage information to Google. “Local-first” does not mean that every optional platform service performs no networking. See the [platform-specific privacy policy](https://hihihiai.com/liftself/privacy).
 
 ## Full backup and restore
 
-Export a LiftSelf JSON backup outside the app before reinstalling, changing phones or making a major import. The file contains the journal’s routines and folders, exercise definitions/images, history, body measurements, preferences and phone-accepted active progress within the supported backup scope. It does not transfer Pro, cloud identity, watch authority or independently managed energy data. Records still only on an offline watch need to return to the phone first.
+Export a LiftSelf JSON backup outside the app when you need an extra recovery copy or want to retain local-only journal content before reinstalling, changing phones or making a major import. This is separate from automatic iCloud restoration of synced records on iPhone. The file contains the journal’s routines and folders, exercise definitions/images, history, body measurements, preferences and phone-accepted active progress within the supported backup scope. It does not transfer Pro, cloud identity, watch authority or independently managed energy data. Records still only on an offline watch need to return to the phone first.
 
-JSON restoration replaces the current journal after preview and confirmation, with recovery protection. CSV imports merge supported history and are not a full backup. Do not assume an automatic operating-system backup will recover the app’s private files. Protect exported files as personal information.
+JSON restoration replaces the current journal after preview and confirmation, with recovery protection. CSV imports merge supported history and are not a full backup. LiftSelf excludes its private files from automatic operating-system backup; this is separate from the app’s own iCloud sync. Keep a file copy of local-only content you want to retain. Protect exported files as personal information.
 
 ## Moving from a previous test build
 

@@ -2,6 +2,12 @@
 
 This records publisher-confirmed changes. It does not declare an App Store or Google Play release.
 
+## 2026-12-05
+
+- Clarified that an iPhone using the same Apple Account can automatically restore routines and completed workout history already uploaded through LiftSelf iCloud sync, without a manual export of those synced records.
+- Added transfer steps and separated iCloud restoration from optional file backups, local-only content, Android/cross-platform transfer, system backup and purchase restoration.
+- Updated availability documentation: iOS is on the App Store with Apple Watch; the website offers Android 1.0.2 (22). Wear OS remains unavailable publicly. The sync-scope description refers to public iOS 1.0.0, not the 1.0.2 review candidate.
+
 ## 2026-11-27
 
 - Corrected English and Chinese availability to match the official website: Android 1.0.0 (20), signed ARM64 APK, Android 7.0+. The download has been public since November 25.
